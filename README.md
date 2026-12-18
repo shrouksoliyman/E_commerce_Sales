@@ -2,7 +2,7 @@
 
 An interactive dark-mode Power BI dashboard analyzing e-commerce revenue, orders, return rates, payment methods, and seller performance.
 
-![Dashboard Preview](Dashboard_scrennshot.png)
+![Dashboard Preview](Dashboard_screenshot.png)
 
 ## 📥 Download Interactive Report
 - **Full Power BI File (`.pbix`):** *(Google Drive link )*
