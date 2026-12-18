@@ -5,7 +5,7 @@ An interactive dark-mode Power BI dashboard analyzing e-commerce revenue, orders
 ![Dashboard Preview](Dashboard_Screenshot.png)
 
 ## 📥 Download Interactive Report
-- **Full Power BI File (`.pbix`):** *(Google Drive link )*
+- **Full Power BI File (`.pbix`):** *(Google Drive link https://drive.google.com/file/d/12z2l6ZUVj2ohNQMSNtzetfWyywzwbcI-/view?usp=drivesdk)*
 
 ## 📊 Key Metrics (KPIs)
 - **Total Revenue** & **Total Orders**
